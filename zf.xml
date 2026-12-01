@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Total products+variants: 2353 -->
 <!-- Total individual products: 696 -->
-<!-- Created: 2026-12-01 00:03:29 -->
-<!-- Trigger: mechanic/scheduler/daily -->
+<!-- Created: 2026-12-01 13:38:51 -->
+<!-- Trigger: shopify/inventory_levels/update -->
 
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   
@@ -2356,7 +2356,7 @@ HADALAN® FGM003 57M je speciální plnivo pro epoxidové a polyuretanové smě
 HADALAN® FBA 32P je jednosložková polyuretanová nátěrová pryskyřice s nízkým obsahem rozpouštědel. Po vyzrání utváří vysoce elastickou membránu, která překlenuje trhliny. Má velmi dobrou odolnost proti oděru a je flexibilní i v chladných podmínkách.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/hahne-hadalan-fba-32p-7kg?variant=52564401422673</URL>
           <PRICE_VAT>6225.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -19, VI: 10 -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: 10 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Hahne-HADALAN-FBA-32P-7kg-flexibilni-jednoslozkova-hydroiozlace.jpg?v=1755784553</IMGURL>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <DELIVERY>
@@ -2550,7 +2550,7 @@ HADALAN® Topcoat G 32P je jednosložková, UV záření odolná a vzdušnou vl
 Speciální transparentní skleněný granulát pro vysokou zátěž. Protiskluzná přísada pro podlahové nátěry HADALAN. Zvyšuje bezpečnost na mokrých površích, odolná otěru, ideální pro balkony, terasy a průmyslové podlahy.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/hahne-hadalan-gp-57dd-500g</URL>
           <PRICE_VAT>495.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -5, VI: 10 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 10 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Hahne-HADALAN-GP-57DD-0-5kg-polyuretanove-pojivo-pro-kamenne-koberce.jpg?v=1755855568</IMGURL>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <DELIVERY>
@@ -2915,7 +2915,7 @@ Naředěný velmi tekutý produkt na bázi polymerů a silikátů. Jeho použit�
 KÖSTER Polysil TG 500 má také zpevňující a hydrofobizační funkci. Materiál je vhodný pro přípravu nasákavého podkladu pod těsnící malty, omítky a stěrkové hydroizolace.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-polysil-tg-500?variant=52622388101457</URL>
           <PRICE_VAT>2870.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 62 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 4, VI: 62 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-Polysil-TG-500-penetrace.jpg?v=1755851589</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -7659,7 +7659,7 @@ Vodná penetrace pro savé podklady, zpevňuje povrch, vyrovnává savost. Ideá
 Gelový odstraňovač nátěrů a graffiti pro fasády, dřevo a kovy. Šetrně čistí povrchy, rychle působí, bez rozpouštědel, vhodný pro sanaci a renovaci starých konstrukcí.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-age?variant=52657613930833</URL>
           <PRICE_VAT>850.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 8 -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: 8 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers-AGE-25l-odstranovac-nateru-a-graffiti.jpg?v=1755865856</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -9290,7 +9290,7 @@ Jemná minerální omítka a tmel pro sanaci zdiva. Kapilárně aktivní, paropr
 HADALAN® PUR Top 32P je jednosložková polyuretanová, světelnému zatížení odolná nátěrová pryskyřice. Po vyzrání utváří barevný vysoce elastický a mechanickému zatížení odolný film, který překlenuje trhliny.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/hahne-hadalan-pur-top-32p-2-5kg?variant=52603738882385</URL>
           <PRICE_VAT>3460.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -12, VI: 10 -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: 10 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Hahne-HADALAN-PUR-Top-32P-2-5kg-ochranny-a-uzaviraci-nater.jpg?v=1755878530</IMGURL>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <DELIVERY>
@@ -11519,7 +11519,7 @@ Přilne k mnoha povrchům, neobsahuje rozpouštědla, silikon, vodu, bitumen a i
 · jednosložkový (1K) materiál připravený k použití· bezešvý vrstva s jednoduchou aplikací· vysokoviskózní konzistence pro plochy se sklonem a vertikální plochy· přilnavost na různých podkladech· vynikající odolnost proti povětrnostním vlivům a ultrafialovému záření· ekologický produkt</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-ms-joint-sealant?variant=52617465528657</URL>
           <PRICE_VAT>470.0</PRICE_VAT>
-          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: -18, VI: 0 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 0 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-MS-Joint-Sealant-jednoslozkovy-sparovaci-tmel-na-bazi-MS-polymeru.jpg?v=1755886982</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -11591,7 +11591,7 @@ Přilne k mnoha povrchům, neobsahuje rozpouštědla, silikon, vodu, bitumen a i
 · jednosložkový (1K) materiál připravený k použití· bezešvý vrstva s jednoduchou aplikací· vysokoviskózní konzistence pro plochy se sklonem a vertikální plochy· přilnavost na různých podkladech· vynikající odolnost proti povětrnostním vlivům a ultrafialovému záření· ekologický produkt</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-ms-joint-sealant?variant=52617465594193</URL>
           <PRICE_VAT>470.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -18, VI: 16 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 16 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-MS-Joint-Sealant-jednoslozkovy-sparovaci-tmel-na-bazi-MS-polymeru.jpg?v=1755886982</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -81609,7 +81609,7 @@ HADALAN® EG145 13E je epoxidová penetrace, která slouží na ochranu a uzav�
 HADALAN® EG145 13E je epoxidová penetrace, která slouží na ochranu a uzavírání podkladů proti vlhkosti. Vylepšuje a zaručuje míru přídržnosti dalších materiálů k podkladu a to i v případě velkých teplotních a vlhkostních změn.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/hahne-hadalan-eg145-13e-new?variant=54834284069201</URL>
           <PRICE_VAT>7895.0</PRICE_VAT>
-          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: -5, VI: 0 -->
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: 0 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Hadalan_EG145-13E_stavbox.webp?v=1788959313</IMGURL>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <DELIVERY>
