@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2362 -->
-<!-- Total individual products: 701 -->
-<!-- Created: 2026-12-03 13:07:16 -->
-<!-- Trigger: shopify/inventory_levels/update -->
+<!-- Total products+variants: 2390 -->
+<!-- Total individual products: 709 -->
+<!-- Created: 2026-12-04 00:00:28 -->
+<!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   
@@ -28847,7 +28847,7 @@ Barva: šedý prášek</DESCRIPTION>
           </DELIVERY>
           <ITEM_ID>421245</ITEM_ID>
 
-          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Přísady a plastifikátory</CATEGORYTEXT>
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Malty</CATEGORYTEXT>
             <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Beton</CATEGORYTEXT>
             
 
@@ -85509,11 +85509,11 @@ Pro lepení keramických obkladů na problematické a rovněž vibrující podkl
           
 
         <SHOPITEM>
-          <PRODUCTNAME>Schönox 2K PU Solid · polyuretanové lepidlo na obklady a dlažbu · 5kg</PRODUCTNAME>
+          <PRODUCTNAME>Schönox AM · sádrová vyhlazovací a vyrovnávací stěrka · 25kg</PRODUCTNAME>
           <DESCRIPTION>Sádrová vyhlazovací a vyrovnávací stěrka s velmi nízkým obsahem emisí.
 Zvlášť vhodná na všechny sádrové podklady a na asfaltové potěry podle normy EN 13 813. Lze ji taképoužít na cementové podklady ve vnitřním prostředí. Po smíchání 6,0 l vody s 25,0 kg prášku je stěrkapřipravená k použití.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/schonox-am</URL>
-          <PRICE_VAT>2465.0</PRICE_VAT>
+          <PRICE_VAT>1065.0</PRICE_VAT>
           <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_AM_stavbox.webp?v=1796299076</IMGURL>
           <MANUFACTURER>Schönox</MANUFACTURER>
@@ -85528,9 +85528,953 @@ Zvlášť vhodná na všechny sádrové podklady a na asfaltové potěry podle n
             <DELIVERY_PRICE>0</DELIVERY_PRICE>
             <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
           </DELIVERY>
-          <ITEM_ID>gid://shopify/Product/11419497070929</ITEM_ID>
+          <ITEM_ID>483096</ITEM_ID>
 
           <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Samonivelační stěrky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447005825</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>AOKCUO-EKOKCHO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox AST · velmi jemná univerzální opravná malta · 15kg</PRODUCTNAME>
+          <DESCRIPTION>Velmi jemná, pevná a univerzální opravná malta.
+Rychle schnoucí, velmi jednoduchá aplikace. Plněné v praktickém 15 kg sáčku s rukojetí.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-ast</URL>
+          <PRICE_VAT>965.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_AST_stavbox.webp?v=1796301529</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>483509</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Malty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447013455</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OLOCOK-EEHYCU</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox COMBILEIT · vodivé lepidlo na podlahové krytiny · 14kg</PRODUCTNAME>
+          <DESCRIPTION>Vodivé univerzální lepidlo pro všechny vodivé krytiny.
+Vhodné pro lepení vodivých a antistatických koberců, krytin z vinylu, gumy a linolea. Není nutná vodivá penetrace.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-combileit</URL>
+          <PRICE_VAT>4995.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Combileit_stavbox.webp?v=1796302459</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>484693</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447007515</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>HUTLCLN-OLEOCNO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox D (8/15/21/35/65) · příčně elastická, speciální těsnící páska · D 8 (8mm)</PRODUCTNAME>
+          <DESCRIPTION>Těsnicí páska.
+Příčně elastická, speciální těsnící páska, kašírovaná textilií. 120 mm široká, pro utěsněnírohů a dilatačních spár pod keramickými krytinami ve vlhkých a mokrých provozech. Certifikováno TZÚS.Produkt získal EC1 Plus.
+Certifikováno TZÚS.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-d-8-15-21-35-65?variant=56065933541713</URL>
+          <PRICE_VAT>5995.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_D-8_stavbox.webp?v=1796304403</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>579900</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Těsnicí pásky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895499543</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>HAYUCTY-TUALCNH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox D (8/15/21/35/65) · příčně elastická, speciální těsnící páska · D 15 (15mm)</PRODUCTNAME>
+          <DESCRIPTION>Těsnicí páska.
+Příčně elastická, speciální těsnící páska, kašírovaná textilií. 120 mm široká, pro utěsněnírohů a dilatačních spár pod keramickými krytinami ve vlhkých a mokrých provozech. Certifikováno TZÚS.Produkt získal EC1 Plus.
+Certifikováno TZÚS.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-d-8-15-21-35-65?variant=56066346877265</URL>
+          <PRICE_VAT>6560.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_D-8_stavbox.webp?v=1796304403</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>579908</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Těsnicí pásky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895499673</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>NUKKCOO-TTKOCYO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox D (8/15/21/35/65) · příčně elastická, speciální těsnící páska · D 21 (21mm)</PRODUCTNAME>
+          <DESCRIPTION>Těsnicí páska.
+Příčně elastická, speciální těsnící páska, kašírovaná textilií. 120 mm široká, pro utěsněnírohů a dilatačních spár pod keramickými krytinami ve vlhkých a mokrých provozech. Certifikováno TZÚS.Produkt získal EC1 Plus.
+Certifikováno TZÚS.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-d-8-15-21-35-65?variant=56066346910033</URL>
+          <PRICE_VAT>7995.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_D-8_stavbox.webp?v=1796304403</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>579910</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Těsnicí pásky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895499703</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>NLNKCHO-LNLKCNO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox D (8/15/21/35/65) · příčně elastická, speciální těsnící páska · D 35 (35mm)</PRODUCTNAME>
+          <DESCRIPTION>Těsnicí páska.
+Příčně elastická, speciální těsnící páska, kašírovaná textilií. 120 mm široká, pro utěsněnírohů a dilatačních spár pod keramickými krytinami ve vlhkých a mokrých provozech. Certifikováno TZÚS.Produkt získal EC1 Plus.
+Certifikováno TZÚS.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-d-8-15-21-35-65?variant=56066346942801</URL>
+          <PRICE_VAT>8550.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_D-8_stavbox.webp?v=1796304403</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>580133</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Těsnicí pásky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895500218</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OKHYCNO-EUUAECEO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox D (8/15/21/35/65) · příčně elastická, speciální těsnící páska · D 65 (65mm)</PRODUCTNAME>
+          <DESCRIPTION>Těsnicí páska.
+Příčně elastická, speciální těsnící páska, kašírovaná textilií. 120 mm široká, pro utěsněnírohů a dilatačních spár pod keramickými krytinami ve vlhkých a mokrých provozech. Certifikováno TZÚS.Produkt získal EC1 Plus.
+Certifikováno TZÚS.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-d-8-15-21-35-65?variant=56066346975569</URL>
+          <PRICE_VAT>14410.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_D-8_stavbox.webp?v=1796304403</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>580134</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Těsnicí pásky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895500232</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>YYKTCYY-EALOOCEH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox DSP · vyrovnávací stěrka na průmyslové podlahy a garáže · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Vysoce kvalitní vyrovnávací stěrka s nízkým obsahem emisí pro přímé použití.
+Vhodná pro všechny druhy podkladů v exteriéru a interiéru. Zvláště vhodná pro vyrovnání průmyslových podlah, stejně jako podlah v garážích a sklepech. SCHÖNOX DSP se vyznačuje nízkým smršťováním, velmi dobrou tekutostí a homogenním betonově šedým vzhledem.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-dsp</URL>
+          <PRICE_VAT>1590.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_DSP_stavbox.webp?v=1796306756</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>483232</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Samonivelační stěrky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447008925</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>LTNCLH-EYTKCNY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox DUROCOLL · disperzní lepidlo na LVT, PVC a CV krytiny · 3kg</PRODUCTNAME>
+          <DESCRIPTION>Pevné disperzní lepidlo se zpevňujícími vlákny s velmi nízkým obsahem emisí.
+Vhodné pro lepení designových krytin z PVC (LVT), podlahových krytin z PVC a CV a vpichovaných krytin na savé podklady. Pro vnitřní použití. Silná elastická lepicí drážka působí proti rozměrovým změnám krytiny.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-durocoll?variant=56067885203793</URL>
+          <PRICE_VAT>815.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Durocoll_stavbox.webp?v=1796309248</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>493367</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447024444</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>NLYCOY-LOTCA</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox DUROCOLL · disperzní lepidlo na LVT, PVC a CV krytiny · 14kg</PRODUCTNAME>
+          <DESCRIPTION>Pevné disperzní lepidlo se zpevňujícími vlákny s velmi nízkým obsahem emisí.
+Vhodné pro lepení designových krytin z PVC (LVT), podlahových krytin z PVC a CV a vpichovaných krytin na savé podklady. Pro vnitřní použití. Silná elastická lepicí drážka působí proti rozměrovým změnám krytiny.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-durocoll?variant=56067968434513</URL>
+          <PRICE_VAT>3470.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Durocoll_stavbox.webp?v=1796309248</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>484591</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447013608</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KEKNCTN-NUYUCYO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox EB V · separační fólie pro přemosťování trhlin · 50 m2 (1x50 m)</PRODUCTNAME>
+          <DESCRIPTION>Separační fólie.
+Oddělovací tkanina pro přemosťování trhlin, která zajišťuje optimální adhezi s lepidly na obklady SCHÖNOX. Ideální pro přestavby, renovace a novostavby v obytných zónách. Pro vnitřní použití.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-eb-v</URL>
+          <PRICE_VAT>6120.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_EB-V_stavbox.webp?v=1796321336</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>532519</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447012540</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>HTNYCO-TELLCO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox EMICLASSIC · univerzální disperzní lepidlo na krytiny · 14kg</PRODUCTNAME>
+          <DESCRIPTION>Univerzální disperzní lepidlo citlivé na tlak.
+Univerzální disperzní lepidlo citlivé na tlak pro všechny flexibilní krytiny, pro textilní krytiny s rubem z PVC nebo PU, s rubem bez obsahu plniv, linolea, krytiny ze syntetické gumy a kročejové protihlukové izolační fólie na savé a nesavé podklady ve vnitřním prostředí.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-emiclassic</URL>
+          <PRICE_VAT>3995.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Emiclassic_stavbox.webp?v=1796322922</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>484590</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447004255</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KNTKCKO-NTNYCKY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · antracit</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56072833106257</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846399</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655132154</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · bahama béžová</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073005891921</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846495</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655132833</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · bílá</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025257809</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>484545</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447002770</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · grafitová</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025290577</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>849486</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655142559</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · havana</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025323345</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846948</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655134103</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · jasmínová</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025356113</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846947</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655133489</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · jura béžová</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025388881</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846494</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655132819</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · karamelová</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025421649</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846945</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655133441</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · manhattan</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025454417</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>847091</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655143211</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · pergamon</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025487185</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846949</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655134127</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · pískově šedá</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025519953</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>859362</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655154071</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · platinově šedá</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025552721</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846493</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655132192</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · stříbrně šedá</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025585489</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846946</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655133465</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · šedá</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025618257</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846496</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
             <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
             
 
@@ -85538,7 +86482,79 @@ Zvlášť vhodná na všechny sádrové podklady a na asfaltové potěry podle n
           <CONDITION>new</CONDITION>
           <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
 
-          <CUSTOM_LABEL_0>EOEUCEE-KLUUCHT</CUSTOM_LABEL_0>
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · tmavě šedá</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025651025</URL>
+          <PRICE_VAT>275.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>849487</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655142573</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EAUCAO-HUYCOO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ES · fungicidní silikon na spoje a dilatační spáry · transparentní</PRODUCTNAME>
+          <DESCRIPTION>Fungicidní silikon.
+Pro tmelení a vyplňování spojů či dilatačních spár. Pro vnitřní i vnější použití. Trvale elastický. Klasifikacepodle EN 15651-3. Splňuje požadavky certifikace EC 1PLUS.
+Balení: 300 ml</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-es?variant=56073025683793</URL>
+          <PRICE_VAT>265.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ES_stavbox.webp?v=1796325116</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>846497</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Silikony</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612655132871</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EONCLY-KLTCAA</CUSTOM_LABEL_0>
         </SHOPITEM>
       
     
