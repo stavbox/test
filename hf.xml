@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2390 -->
-<!-- Total individual products: 709 -->
-<!-- Created: 2026-12-04 00:00:26 -->
-<!-- Trigger: mechanic/scheduler/daily -->
+<!-- Total products+variants: 2392 -->
+<!-- Total individual products: 711 -->
+<!-- Created: 2026-12-04 13:28:10 -->
+<!-- Trigger: shopify/inventory_levels/update -->
 
 <SHOP>
   
@@ -9704,7 +9704,7 @@ Vzhledem k váze je možné křemičitý písek objednat pouze s jinými produkt
           <URL>https://www.stavbox.cz/products/sika-quartz-sand-kremicity-pisek-25kg?variant=52873136144721</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Sika-Quartz-Sand_opt.jpg?v=1769088781</IMGURL>
           <PRICE_VAT>405.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -1, VI: S -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -2, VI: S -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Příměsi do stavebních hmot</CATEGORYTEXT>
           <MANUFACTURER>Sika</MANUFACTURER>
           <EAN>7612894917802</EAN>
@@ -40268,6 +40268,40 @@ Balení: 300 ml</DESCRIPTION>
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Tmely, silikony a lepidla</CATEGORYTEXT>
           <MANUFACTURER>Schönox</MANUFACTURER>
           <EAN>7612655132871</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>485030</ITEM_ID>
+          <PRODUCTNAME>Schönox FLOORLASTIC EXTRA · disperzní lepidlo na PVC a CV krytiny · 20kg</PRODUCTNAME>
+          <PRODUCT>Schönox FLOORLASTIC EXTRA · 20kg - Disperzní lepidlo</PRODUCT>
+          <DESCRIPTION>Disperzní komfortní lepidlo pro lepení PVC s nízkým podílem emisí - nová receptura.
+Vysoce kvalitní disperzní lepidlo s velmi silnou počáteční lepivostí a dlouhou otevřenou dobou (možnost korekce lepeného dílce). Vhodné pro lepení PVC-, CV- a textilních krytin s rubem pokrytým PVC nebo pěnovkou. Pro lepení jsou vhodné všechny nasákavé vodorovné podklady ve vnitřním prostředí. Pro ideální funkčnost lepidla doporučujeme podklad vždy vyhladit příslušnou nivelační stěrkou SCHÖNOX.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-floorlastic-extra</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Floorlastic-Extra_stavbox.webp?v=1796360055</IMGURL>
+          <PRICE_VAT>2995.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Tmely, silikony a lepidla</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>4016447016654</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>698081</ITEM_ID>
+          <PRODUCTNAME>Schönox FP · výplňová penetrace s vyrovnávací schopností · 15kg</PRODUCTNAME>
+          <PRODUCT>Schönox FP · 15kg - Výplňová penetrace</PRODUCT>
+          <DESCRIPTION>Jedno-komponentní výplňová penetrace s vyrovnávací schopností.
+Pro penetrování a vyplňování v jednom kroku. Zabraňuje pronikání vyrovnávacích stěrek spoji mezi dřevěnými deskami a prohlubněmi způsobenými vymytými spárami u starých keramických dlaždic. Rychlé řešení společně s SCHÖNOX výztužnou sítí pro stabilizaci podkladu.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-fp</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_FP_stavbox.webp?v=1796361168</IMGURL>
+          <PRICE_VAT>4370.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Penetrace</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895770789</EAN>
         </SHOPITEM>
       
     

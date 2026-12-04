@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2390 -->
-<!-- Total individual products: 709 -->
-<!-- Created: 2026-12-04 00:00:28 -->
-<!-- Trigger: mechanic/scheduler/daily -->
+<!-- Total products+variants: 2392 -->
+<!-- Total individual products: 711 -->
+<!-- Created: 2026-12-04 13:28:11 -->
+<!-- Trigger: shopify/inventory_levels/update -->
 
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   
@@ -20704,7 +20704,7 @@ Lze jej také použít ke zvýšení objemu (plnění) vybraných potěrů a mal
 Vzhledem k váze je možné křemičitý písek objednat pouze s jinými produkty stavební chemie. Vyzvednutí na prodejně je možné.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/sika-quartz-sand-kremicity-pisek-25kg?variant=52873136144721</URL>
           <PRICE_VAT>405.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -1, VI: S -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -2, VI: S -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Sika-Quartz-Sand_opt.jpg?v=1769088781</IMGURL>
           <MANUFACTURER>Sika</MANUFACTURER>
           <DELIVERY>
@@ -86555,6 +86555,80 @@ Balení: 300 ml</DESCRIPTION>
           <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
 
           <CUSTOM_LABEL_0>EONCLY-KLTCAA</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox FLOORLASTIC EXTRA · disperzní lepidlo na PVC a CV krytiny · 20kg</PRODUCTNAME>
+          <DESCRIPTION>Disperzní komfortní lepidlo pro lepení PVC s nízkým podílem emisí - nová receptura.
+Vysoce kvalitní disperzní lepidlo s velmi silnou počáteční lepivostí a dlouhou otevřenou dobou (možnost korekce lepeného dílce). Vhodné pro lepení PVC-, CV- a textilních krytin s rubem pokrytým PVC nebo pěnovkou. Pro lepení jsou vhodné všechny nasákavé vodorovné podklady ve vnitřním prostředí. Pro ideální funkčnost lepidla doporučujeme podklad vždy vyhladit příslušnou nivelační stěrkou SCHÖNOX.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-floorlastic-extra</URL>
+          <PRICE_VAT>2995.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Floorlastic-Extra_stavbox.webp?v=1796360055</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>485030</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447016654</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EYNNCAN-HONKCYY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox FP · výplňová penetrace s vyrovnávací schopností · 15kg</PRODUCTNAME>
+          <DESCRIPTION>Jedno-komponentní výplňová penetrace s vyrovnávací schopností.
+Pro penetrování a vyplňování v jednom kroku. Zabraňuje pronikání vyrovnávacích stěrek spoji mezi dřevěnými deskami a prohlubněmi způsobenými vymytými spárami u starých keramických dlaždic. Rychlé řešení společně s SCHÖNOX výztužnou sítí pro stabilizaci podkladu.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-fp</URL>
+          <PRICE_VAT>4370.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_FP_stavbox.webp?v=1796361168</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>698081</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Barvy a laky | Penetrace</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895770789</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KATLCUY-OENOCOH</CUSTOM_LABEL_0>
         </SHOPITEM>
       
     
