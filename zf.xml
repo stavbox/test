@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2392 -->
-<!-- Total individual products: 711 -->
-<!-- Created: 2026-12-04 13:28:11 -->
-<!-- Trigger: shopify/inventory_levels/update -->
+<!-- Total products+variants: 2409 -->
+<!-- Total individual products: 727 -->
+<!-- Created: 2026-12-05 00:00:30 -->
+<!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   
@@ -15259,7 +15259,7 @@ KÖSTER PU Primer 120 podporuje přilnavost polyuretanových tmelů k neporézn
           </DELIVERY>
           <ITEM_ID>J138250</ITEM_ID>
 
-          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Barvy a laky | Penetrace</CATEGORYTEXT>
             <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Přísady a plastifikátory</CATEGORYTEXT>
             
 
@@ -20704,7 +20704,7 @@ Lze jej také použít ke zvýšení objemu (plnění) vybraných potěrů a mal
 Vzhledem k váze je možné křemičitý písek objednat pouze s jinými produkty stavební chemie. Vyzvednutí na prodejně je možné.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/sika-quartz-sand-kremicity-pisek-25kg?variant=52873136144721</URL>
           <PRICE_VAT>405.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -2, VI: S -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -1, VI: S -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Sika-Quartz-Sand_opt.jpg?v=1769088781</IMGURL>
           <MANUFACTURER>Sika</MANUFACTURER>
           <DELIVERY>
@@ -53175,7 +53175,7 @@ Olejová lazura 3v1 pro dřevo v exteriéru. Impregnace, základ i lazura v jedn
   </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hk-lazura-3v1?variant=54064450175313</URL>
           <PRICE_VAT>1100.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 794 -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: 794 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HK-lazura-3v1_dl_stavbox.jpg?v=1781440745</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -86629,6 +86629,633 @@ Pro penetrování a vyplňování v jednom kroku. Zabraňuje pronikání vyrovn�
           <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
 
           <CUSTOM_LABEL_0>KATLCUY-OENOCOH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox HP RAPID · PU penetrace na podklady se zbytkovou vlhkostí · 11kg</PRODUCTNAME>
+          <DESCRIPTION>1K PU primer bez obsahu rozpouštědel.
+Vhodný na podklady s vysokou zbytkovou vlhkostí. Také na podlahy s podlahovým vytápěním. Zpevní vrchní vrstvu potěru a upraví savost podkladů. Pro vnitřní i venkovní použití. Rychlé a bezpečné řešení pro kritické podklady.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-hp-rapid</URL>
+          <PRICE_VAT>8790.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_HP-Rapid_stavbox.webp?v=1796388571</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>552099</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Barvy a laky | Penetrace</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895434148</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OHYACU-EUHNNCOH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox iFIX® TOOLBOX · sada nářadí pro lepení hydroizolačních pásů</PRODUCTNAME>
+          <DESCRIPTION>Pro optimální lepení izolačních pásů SCHÖNOX AB.
+válečkovacím lepidlem SCHÖNOX iFIX® doporučujeme set nářadí SCHÖNOX iFIX® TOOLBOX, který obsahuje 2 válečky SCHÖNOX iFIX® Roller 100 a 180 mm, vyhlazovací stěrka SCHÖNOX iFIX® Tool, ochranné rukavice a ulamovací nůž. Set je také vhodný pro použití s válečkovacím lepidlem SCHÖNOX RK 20.
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-ifix-toolbox</URL>
+          <PRICE_VAT>850.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_iFIX-Toolbox_stavbox.webp?v=1796389604</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>525460</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>4016447025151</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OKECEN-EUUUCLE</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox LINO XTREME · disperzní lepidlo na linoleum a marmoleum · 14kg</PRODUCTNAME>
+          <DESCRIPTION>Speciální disperzní lepidlo na Linoleum nebo Marmoleum v rolích.
+Disperzní lepidlo s vysokou počáteční lepivostí a extrémní pevnost spojů. Používá se na lepení krytin v bytech i středně namáhaných komerčních prostorách. Výhodou je nízká spotřeba, dobrá roztíratelnost, bez nutnosti odvětrání. Vhodné pro jednostranné lepení linolea v pásech, korklinolea nebo korkmentu na savé podklady ve vnitřním prostředí.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-lino-xtreme</URL>
+          <PRICE_VAT>2730.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Lino-Xtreme_stavbox.webp?v=1796390431</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>493369</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447024147</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EATNCUN-HKEOCKE</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox MFC · multifunkční těsnicí roh k vanám a sprchovým vaničkám · 2 ks / karton</PRODUCTNAME>
+          <DESCRIPTION>Multifunkční roh.
+K utěsnění stěnových spojů ve vanách a sprchových vaničkách a dalších speciálních instalačních situacích. Na obou stranách fleecová podšívka se samolepícími butylovými proužky.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-mfc</URL>
+          <PRICE_VAT>840.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_MFC_stavbox.webp?v=1796391379</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>579735</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Těsnicí pásky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895499239</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OENCYN-LYYCYE</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox MULTIFIX · fixační lepidlo na krytiny v rolích a dílcích · 14kg</PRODUCTNAME>
+          <DESCRIPTION>Speciální fixační disperzní lepidlo na povlakové krytiny v rolích či dílcích.
+Disperzní lepidlo s vysokou počáteční lepivostí a extrémní pevnosti spojů. Používá se k odnímatelnému vodorovnému lepení povlakových krytin. Výhodou je nízká spotřeba, dobrá roztíratelnost, možná aplikace válečkem a rychlý náběh lepivosti. Ekologicky výrobek s velmi nízkým podílem emisi EC 1 bez vlivu na zdraví řemeslníků i budoucích uživatelů.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-multifix</URL>
+          <PRICE_VAT>3720.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Multifix_stavbox.webp?v=1796392522</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>493366</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447024277</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KKTLCUL-NHTTCH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox PL · cementová opravná a vyrovnávací malta · 5kg</PRODUCTNAME>
+          <DESCRIPTION>Univerzální malta na opravy.
+Pevná cementová vyrovnávací a reprofilační malta s přísadou pryskyřice. Pro tmelení děr a štěrbin na stěnách a podlahách. Použitelná v silnější vrstvě jako opravná, vyhlazující a vyrovnávací hmota. Vynikající fyzikální vlastnosti. Malé pnutí. Pro tloušťky vrstev 1-10 mm bez materiálu zvětšujícího objem. Nastavitelná pro tloušťku vrstvy až 30 mm. Pro vnitřní i vnější použití. Cementový potěrový materiál dle EN 13813 CT-C16-F4.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-pl?variant=56102633800017</URL>
+          <PRICE_VAT>490.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_PL_stavbox.webp?v=1796393414</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>562252</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Malty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895464398</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KLLCKO-OTNCTO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox PL · cementová opravná a vyrovnávací malta · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Univerzální malta na opravy.
+Pevná cementová vyrovnávací a reprofilační malta s přísadou pryskyřice. Pro tmelení děr a štěrbin na stěnách a podlahách. Použitelná v silnější vrstvě jako opravná, vyhlazující a vyrovnávací hmota. Vynikající fyzikální vlastnosti. Malé pnutí. Pro tloušťky vrstev 1-10 mm bez materiálu zvětšujícího objem. Nastavitelná pro tloušťku vrstvy až 30 mm. Pro vnitřní i vnější použití. Cementový potěrový materiál dle EN 13813 CT-C16-F4.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-pl?variant=56102647038289</URL>
+          <PRICE_VAT>1055.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_PL_stavbox.webp?v=1796393414</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>481110</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Malty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895170053</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>ANOCTO-EKNUCKO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox PRO DESIGN · lepidlo na LVT s dlouhou otevřenou dobou · 11kg</PRODUCTNAME>
+          <DESCRIPTION>Lepidlo pro LVT krytiny s dlouhou otevřenou dobou.
+Vhodné pro lepení LVT krytin. Dlouhá doba zpracovatelnosti umožňuje aplikování lepidla najednou i pro velké plochy a umožňuje získání dostatečného času na vyřešení detailů. Toto lepidlo, zesílené vlákny, může být aplikováno zubovou stěrkou či válečkem. Nalepená krytina může být ihned zatížena.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-pro-design</URL>
+          <PRICE_VAT>3470.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Pro-Design_stavbox.webp?v=1796394493</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>730651</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895838069</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KEKOCNH-NUYKCEY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox PU 900 · polyuretanové lepidlo na PVC a gumové krytiny · 7,05kg</PRODUCTNAME>
+          <DESCRIPTION>Dvousložkové polyuretanové lepidlo bez obsahu rozpouštedel.
+Vhodné pro lepení elastických krytin, zejména PVC a gumových krytin ve forme ctvercu, a pro radu dalších  materiálu na savé i nesavé podklady.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-pu-900</URL>
+          <PRICE_VAT>2350.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_PU-900_stavbox.webp?v=1796396035</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>481685</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447012458</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>ENHLCUO-KTAHCYY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox PZG · armovací síťovina pro sešití potěrů a přemostění trhlin · 25 m2 (1x25 m)</PRODUCTNAME>
+          <DESCRIPTION>Speciální síťovina pro vyztužení a sešití potěrů s velkou hustotou trhlin.
+Armovací sítovina ze skelných vláken, odolná proti alkáliím, pro přemostění trhlin, zesílení malt a vyrovnávacích podlahových stěrek při aplikaci do tenkého lože, zejména pro dřevěné podklady. SCHÖNOX PZG je extrémně odolná proti roztržení a použitelná pro řadu účelů. Pro vnitřní i vnější použití.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-pzg</URL>
+          <PRICE_VAT>6590.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_PZG_stavbox.webp?v=1796396633</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>532530</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447015060</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>NUNTCTO-TTTNCKO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox Q1 · cementové lepidlo na nasákavé keramické obklady · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Cementové standardní práškové lepidlo.
+Tixotropní lepidlo pro nasákavé keramické obklady na savé podklady. Určeno pro vnitřní i vnější prostředí. Klasifikace: C1 TE - standardně tvrdnoucí cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí.
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-q1</URL>
+          <PRICE_VAT>360.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Q1_stavbox.webp?v=1796405795</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>514503</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>7612895304595</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KKUCO-NKHCO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox Q2 · cementové lepidlo na slinutou a keramickou dlažbu · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Zlepšené cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí.
+S redukovanou prašností. Zvláště vhodné pro pokládání jemně slinuté dlažby, keramické dlažby a desek do tenkého a středního lože. Vhodné na stěny a podlahy ve vnitřním a venkovním prostředí. Vhodné také na lepení dlažby a na podlahy s podlahovým topením. Klasifikace: C2 TE zlepšené cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí.
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-q2</URL>
+          <PRICE_VAT>625.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Q2_stavbox.webp?v=1796406819</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>514498</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>7612895304960</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>HYNCH-THYCE</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox Q2 RAPID · rychlé cementové lepidlo na keramickou dlažbu · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Rychle tuhnoucí, zlepšené cementové lepidlo s redukovanou prašností.
+Zvláště vhodné pro pokládání jemně slinuté dlažby, keramické dlažby a desek do tenkého a středního lože. Vhodné na stěny a podlahy ve vnitřním a venkovním prostředí. Vhodné pro podlahové topení. Klasifikace: C2 FTE zlepšené, rychle tvrdnoucí cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí.
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-q2-rapid</URL>
+          <PRICE_VAT>1245.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Q2-Rapid_stavbox.webp?v=1796407473</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>503619</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>4016447024291</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>TAHCYY-ENATCEH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox Q4 · flexibilní lepidlo na obklady, dlažbu a kámen · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Flexibilní lepidlo pro profesionální použití s redukovanou prašností.
+Pro pokládku všech typů keramických a slinutých obkladů a dlažeb, přírodního i umělého kamene (s výjimkou mramoru). Vhodné pro vnitřní i vnější prostředí. Klasifikace: C2 TE S1 zlepšené, flexibilní cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí.
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-q4</URL>
+          <PRICE_VAT>875.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Q4_stavbox.webp?v=1796408206</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>514505</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>7612895304601</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OHTCUY-EUHECOH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox Q4 Rapid · rychlé flexibilní lepidlo na obklady a dlažbu · 15kg</PRODUCTNAME>
+          <DESCRIPTION>Rychle tvrdnoucí flexibilní lepidlo pro profesionální použití.
+Vysoce sníženou prašností. Díky využití moderních surovin a inovační výrobní technologii vytváří během míchání cca o 90 % méně prachu. Pro pokládku všech typů keramických dlaždic, přírodního kamene odolného proti barevným změnám a jemně slinutých dlaždic. Vhodné pro lepení dlaždic na dlaždice ve vnitřních prostorech a u systémů podlahového vytápění. Optimalizovaná spotřeba díky použití lehčených plniv. Pro vnitřní i vnější instalace na stěny i na podlahy.
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-q4-rapid</URL>
+          <PRICE_VAT>835.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Q4-Rapid_stavbox.webp?v=1796408876</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>509490</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>4016447024956</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OEKCEL-LYHCTH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox Q6 · flexibilní lepidlo do tenkého, středního a silného lože · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Flexibilní, univerzální práškové lepidlo se silně redukovanou prašností.
+Hydraulicky tuhnoucí, vysoce flexibilní práškové lepidlo s lehčenými plnivy a redukovanou prašností. Optimální spotřeba i zpracování. SCHÖNOX Q6 uvolňuje na základě nejmodernějších surovin a inovativních výrobních technologií během míchání s vodou až o 90% méně prachových částic. SCHÖNOX Q6 je univerzální lepidlo pro lepení do tenkého, středního i silného lože na stěnách a podlahách. Lze použít i jako lepidlo pro tekuté lože na podlahách. Klasifikace: C2 TE S1 zlepšené, flexibilní cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí.
+  </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-q6</URL>
+          <PRICE_VAT>1120.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Q6_stavbox.webp?v=1796411038</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>491440</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>4016447024178</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>AYOCEH-EHEOCYY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox Q6 W · bílé flexibilní lepidlo pro různé tloušťky lože · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Bílé flexibilní, univerzální práškové lepidlo se silně redukovanou prašností.
+Hydraulicky tuhnoucí, vysoce flexibilní práškové lepidlo s lehčenými plnivy a redukovanou prašností. Optimální spotřeba i zpracování. SCHÖNOX Q6 uvolňuje na základě nejmodernějších surovin a inovativních výrobních technologií během míchání s vodou až o 90% méně prachových částic. SCHÖNOX Q6 je univerzální lepidlo pro lepení do tenkého, středního i silného lože na stěnách a podlahách. Lze použít i jako lepidlo pro tekuté lože na podlahách. Klasifikace: C2 TE S1 zlepšené, flexibilní cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí.
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-q6-w</URL>
+          <PRICE_VAT>1420.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Q6-W_stavbox.webp?v=1796411860</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>492888</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>4016447024185</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>YALCN-EAALCY</CUSTOM_LABEL_0>
         </SHOPITEM>
       
     
