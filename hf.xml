@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2409 -->
-<!-- Total individual products: 727 -->
-<!-- Created: 2026-12-05 00:00:28 -->
+<!-- Total products+variants: 2417 -->
+<!-- Total individual products: 732 -->
+<!-- Created: 2026-12-06 00:00:21 -->
 <!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP>
@@ -28349,7 +28349,7 @@ Vysoce krycí barva na vodní bázi pro dřevo v exteriéru i interiéru. Elasti
           <URL>https://www.stavbox.cz/products/remmers-df-kryci-barva?variant=54073659457873</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_DF-Kryci-barva_dl_stavbox.jpg?v=1781548802</IMGURL>
           <PRICE_VAT>1030.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: 250 -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -1, VI: 250 -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Barvy a laky | Barvy, laky na dřevo | Barvy na dřevo</CATEGORYTEXT>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <EAN>4004707025676</EAN>
@@ -28589,7 +28589,7 @@ Vysoce krycí barva na vodní bázi pro dřevo v exteriéru i interiéru. Elasti
           <URL>https://www.stavbox.cz/products/remmers-df-kryci-barva?variant=54073659949393</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_DF-Kryci-barva_dl_stavbox.jpg?v=1781548802</IMGURL>
           <PRICE_VAT>1030.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: 27 -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -1, VI: 27 -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Barvy a laky | Barvy, laky na dřevo | Barvy na dřevo</CATEGORYTEXT>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <EAN>4004707025720</EAN>
@@ -40597,6 +40597,139 @@ Hydraulicky tuhnoucí, vysoce flexibilní práškové lepidlo s lehčenými plni
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Tmely, silikony a lepidla</CATEGORYTEXT>
           <MANUFACTURER>Schönox</MANUFACTURER>
           <EAN>4016447024185</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>487563</ITEM_ID>
+          <PRODUCTNAME>Schönox RM · jemná rychleschnoucí opravná malta · 20kg</PRODUCTNAME>
+          <PRODUCT>Schönox RM · 20kg - Opravná malta</PRODUCT>
+          <DESCRIPTION>Velmi jemná, pevná a univerzální opravná malta.
+Rychle schnoucí, jemně vyhladitelná, lehce zpracovatelná a tvarovatelná hmota s &quot;tekutým&quot; efektem. Snadno se míchá, netuhne ihned po namíchání. Vyznačuje se vysokou tvrdostí a pevností, snadno se brousí. Kasifikace: CT-C30-F7.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-rm</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_RM_stavbox.webp?v=1796494229</IMGURL>
+          <PRICE_VAT>970.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Sanace</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>4016447023447</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>483234</ITEM_ID>
+          <PRODUCTNAME>Schönox RR · rychletuhnoucí opravná malta pro vrstvy 1–50 mm · 25kg</PRODUCTNAME>
+          <PRODUCT>Schönox RR · 25kg - Opravná malta</PRODUCT>
+          <DESCRIPTION>Rychletuhnoucí opravná malta pro vrstvy od 1 do 50 mm.
+Používá se k vyrovnávání a špachtlování s vysokým náběhem pevností, bez smrštění. Vhodná pro rychlé opravy betonových ploch, schodů, pro vytvoření nájezdů a pro přímé lepení krytin ve vnitřním prostředí. Po smíchání 5,5 l vody s 25,0 kg prášku je malta SCHÖNOX RR připravená k použití. Klasifikace: CT-C25-F7. GISCODE ZP1 - výrobek obsahuje cement, s nízkým podílem chromu.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-rr</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_RR_stavbox.webp?v=1796494762</IMGURL>
+          <PRICE_VAT>1330.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Sanace</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>4016447004088</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>579767</ITEM_ID>
+          <PRODUCTNAME>Schönox SB SET · sada těsnicí pásky k vanám a sprchovým vaničkám</PRODUCTNAME>
+          <PRODUCT>Schönox SB SET - Sada těsnicí pásky</PRODUCT>
+          <DESCRIPTION>Těsnicí páska k vaně s butylovými samolepicími pásy.
+pro utěsnění stěn kolem vany nebo sprchové vaničky. SCHÖNOX SB SET obsahuje: 10 m role těsnicí pásky na vany + 4 butylové tyčinky + 1 vyřezávací šablona.
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sb-set</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SB-Set_stavbox.webp?v=1796495374</IMGURL>
+          <PRICE_VAT>1870.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební pásky</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895499284</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>579903</ITEM_ID>
+          <PRODUCTNAME>Schönox SC (L / R) · kout se schodovou hranou 20 mm · L 20 - 10ks</PRODUCTNAME>
+          <PRODUCT>Schönox SC (L / R) · L 20 - 10ks - Tesnicí páska</PRODUCT>
+          <DESCRIPTION>Kout se schodovou hranou.
+v provedení:L - levý / R - pravývýška hrany 20 mm
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sc-l-r?variant=56131722674513</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SC_stavbox.webp?v=1796495917</IMGURL>
+          <PRICE_VAT>2250.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební pásky</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895499581</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>579904</ITEM_ID>
+          <PRODUCTNAME>Schönox SC (L / R) · kout se schodovou hranou 20 mm · R 20 - 10ks</PRODUCTNAME>
+          <PRODUCT>Schönox SC (L / R) · R 20 - 10ks - Tesnicí páska</PRODUCT>
+          <DESCRIPTION>Kout se schodovou hranou.
+v provedení:L - levý / R - pravývýška hrany 20 mm
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sc-l-r?variant=56131722707281</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SC_stavbox.webp?v=1796495917</IMGURL>
+          <PRICE_VAT>2250.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební pásky</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895499604</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>483348</ITEM_ID>
+          <PRODUCTNAME>Schönox SHP · akrylátová penetrace na hladké a nesavé podklady · 1kg</PRODUCTNAME>
+          <PRODUCT>Schönox SHP · 1kg - Akrylátová penetrace</PRODUCT>
+          <DESCRIPTION>Speciální jednosložková akrylátová disperze bez obsahu rozpouštědel.
+Pro neporušené, hladké a nesavé podklady. Zvláště vhodná pro pokládku na staré vinylové, linoleové a gumové krytiny.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-shp?variant=56131761013073</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SHP_stavbox.webp?v=1796496619</IMGURL>
+          <PRICE_VAT>330.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Penetrace</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>4016447010676</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>483203</ITEM_ID>
+          <PRODUCTNAME>Schönox SHP · akrylátová penetrace na hladké a nesavé podklady · 5kg</PRODUCTNAME>
+          <PRODUCT>Schönox SHP · 5kg - Akrylátová penetrace</PRODUCT>
+          <DESCRIPTION>Speciální jednosložková akrylátová disperze bez obsahu rozpouštědel.
+Pro neporušené, hladké a nesavé podklady. Zvláště vhodná pro pokládku na staré vinylové, linoleové a gumové krytiny.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-shp?variant=56131771138385</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SHP_stavbox.webp?v=1796496619</IMGURL>
+          <PRICE_VAT>1450.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Penetrace</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>4016447010454</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>483284</ITEM_ID>
+          <PRODUCTNAME>Schönox SHP · akrylátová penetrace na hladké a nesavé podklady · 12kg</PRODUCTNAME>
+          <PRODUCT>Schönox SHP · 12kg - Akrylátová penetrace</PRODUCT>
+          <DESCRIPTION>Speciální jednosložková akrylátová disperze bez obsahu rozpouštědel.
+Pro neporušené, hladké a nesavé podklady. Zvláště vhodná pro pokládku na staré vinylové, linoleové a gumové krytiny.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-shp?variant=56131771171153</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SHP_stavbox.webp?v=1796496619</IMGURL>
+          <PRICE_VAT>3385.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Penetrace</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>4016447018726</EAN>
         </SHOPITEM>
       
     
