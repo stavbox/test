@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2417 -->
-<!-- Total individual products: 732 -->
-<!-- Created: 2026-12-06 00:00:21 -->
-<!-- Trigger: mechanic/scheduler/daily -->
+<!-- Total products+variants: 2437 -->
+<!-- Total individual products: 735 -->
+<!-- Created: 2026-12-06 19:48:44 -->
+<!-- Trigger: shopify/inventory_levels/update -->
 
 <SHOP>
   
@@ -37716,7 +37716,7 @@ Barva: žlutý</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/pci-apogel-sh</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/PCI_Apogel-SH_stavbox.webp?v=1788706606</IMGURL>
           <PRICE_VAT>1095.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -6, VI: S -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Hydroizolace</CATEGORYTEXT>
           <MANUFACTURER>PCI</MANUFACTURER>
           <EAN>4083200108529</EAN>
@@ -40730,6 +40730,313 @@ Pro neporušené, hladké a nesavé podklady. Zvláště vhodná pro pokládku n
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Penetrace</CATEGORYTEXT>
           <MANUFACTURER>Schönox</MANUFACTURER>
           <EAN>4016447018726</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>641860</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · antracit (31)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · antracit (31) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138689216849</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895640334</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>641848</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · bahama béžová (46)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · bahama béžová (46) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138899456337</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895639994</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>641847</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · bali hnědá (61)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · bali hnědá (61) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944086353</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895639970</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642123</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · bílá (10)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · bílá (10) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944119121</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641164</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642165</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · grafitová (34)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · grafitová (34) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944151889</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641485</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642168</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · havana (58)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · havana (58) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944184657</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641522</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642172</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · jasmínová (43)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · jasmínová (43) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944217425</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641621</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642174</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · jura béžová (52)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · jura béžová (52) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944250193</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641669</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642163</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · karamelová (55)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · karamelová (55) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944282961</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641447</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642138</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · manhattan (16)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · manhattan (16) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944315729</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641379</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642135</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · pergamon (40)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · pergamon (40) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944348497</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641331</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642129</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · pískovec (49)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · pískovec (49) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944381265</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641256</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642125</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · pískově šedá (22)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · pískově šedá (22) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944414033</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641201</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>642133</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · platinově šedá (25)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · platinově šedá (25) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944446801</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895641300</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>641718</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · stříbrně šedá (13)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · stříbrně šedá (13) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944479569</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895639819</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>641567</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · šedá (19)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · šedá (19) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944512337</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895638959</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>641863</ITEM_ID>
+          <PRODUCTNAME>Schönox SF DESIGN · spárovací hmota na velké formáty, kámen a sklo · tmavě šedá (28)</PRODUCTNAME>
+          <PRODUCT>Schönox SF DESIGN · tmavě šedá (28) - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Designová spárovací hmota.
+Vhodná pro spárování velkoformátových dlaždic, jemně slinuté keramické dlažby, přírodního kamene (citlivého i méně citlivého na barevné změny) a skleněné dlažby. Pro vnitřní i vnější použití. SCHÖNOX SF DESIGN je optimalizován pro rychlé vytvrzení a barevnou stálost.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sf-design?variant=56138944545105</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SF-Design_stavbox.webp?v=1796570029</IMGURL>
+          <PRICE_VAT>455.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895640396</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>483233</ITEM_ID>
+          <PRODUCTNAME>Schönox SP · cementová samonivelační stěrka pro vrstvy 1–25 mm · 25kg</PRODUCTNAME>
+          <PRODUCT>Schönox SP · 25kg - Samonivelační stěrka</PRODUCT>
+          <DESCRIPTION>Cementová samonivelační stěrka pro vrstvy od 1 do 25 mm.
+vhodná na všechny sádrové a cementové podklady ve vnitřním prostředí. SCHÖNOX SP se vyznačuje velmi malým smršťováním. Po smíchání 6,5 l vody s 25,0 kg prášku je stěrka SCHÖNOX SP připravená k použití.Klasifikace: CT-C35-F7. Výrobek s certifikací EC1 PLUS pro velmi nízké emise.
+  </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-sp</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SP_stavbox.webp?v=1796572534</IMGURL>
+          <PRICE_VAT>1055.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Příměsi do stavebních hmot</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>4016447022488</EAN>
+        </SHOPITEM>
+      
+    
+  
+          <SHOPITEM>
+          <ITEM_ID>582397</ITEM_ID>
+          <PRODUCTNAME>Schönox SU · rychletuhnoucí flexibilní spárovací hmota · šedá · 5kg</PRODUCTNAME>
+          <PRODUCT>Schönox SU · šedá · 5kg - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Rychletuhnoucí flexibilní univerzální spárovací hmota.
+pro spárování kamenných dlaždic, jemně slinutých dlaždic, pásků, klinkerů, dlažby z lomového kamene, ztenčených cihel a podobných materiálů s málo savým nebo nesavým střepem. Rovněž pro nestálobarevný přírodní kámen v trvale vlhkém prostředí a tam, kde je spárovací hmota vystavena velkému mechanickému a tepelnému namáhání. Pro vnitřní i vnější prostory.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-su?variant=56139285561681</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SU_stavbox.webp?v=1796573253</IMGURL>
+          <PRICE_VAT>470.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>7612895506432</EAN>
+        </SHOPITEM>
+      
+          <SHOPITEM>
+          <ITEM_ID>483610</ITEM_ID>
+          <PRODUCTNAME>Schönox SU · rychletuhnoucí flexibilní spárovací hmota · šedá · 15kg</PRODUCTNAME>
+          <PRODUCT>Schönox SU · šedá · 15kg - Spárovací hmota</PRODUCT>
+          <DESCRIPTION>Rychletuhnoucí flexibilní univerzální spárovací hmota.
+pro spárování kamenných dlaždic, jemně slinutých dlaždic, pásků, klinkerů, dlažby z lomového kamene, ztenčených cihel a podobných materiálů s málo savým nebo nesavým střepem. Rovněž pro nestálobarevný přírodní kámen v trvale vlhkém prostředí a tam, kde je spárovací hmota vystavena velkému mechanickému a tepelnému namáhání. Pro vnitřní i vnější prostory.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-su?variant=56139304829265</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_SU_stavbox.webp?v=1796573253</IMGURL>
+          <PRICE_VAT>1195.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <EAN>4016447023072</EAN>
         </SHOPITEM>
       
     
