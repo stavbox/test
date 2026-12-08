@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2437 -->
-<!-- Total individual products: 735 -->
-<!-- Created: 2026-12-07 11:23:37 -->
-<!-- Trigger: shopify/inventory_levels/update -->
+<!-- Total products+variants: 2452 -->
+<!-- Total individual products: 743 -->
+<!-- Created: 2026-12-08 00:00:24 -->
+<!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   
@@ -15,7 +15,7 @@ Remmers MB 2K (dříve známý jako Multi-Baudicht) je nejprodávanější hydro
 </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-mb-2k?variant=52666012827985</URL>
           <PRICE_VAT>1590.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 0 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 2, VI: 0 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers-MB-2K-25kg-3plus3-multifunkcni-hydroizolacni-sterka.jpg?v=1755775945</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -44663,7 +44663,7 @@ Balení: 25kg</DESCRIPTION>
 Balení: 25kg</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/mc-bauchemie-mc-rockmortar-l?variant=53562678477137</URL>
           <PRICE_VAT>545.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -1, VI: S -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: S -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/MC-RockMortar_L_stavbox.webp?v=1776492154</IMGURL>
           <MANUFACTURER>MC-Bauchemie</MANUFACTURER>
           <DELIVERY>
@@ -44768,7 +44768,7 @@ Balení: 25kg</DESCRIPTION>
 Balení: 25kg</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/mc-bauchemie-mc-rockmortar-l?variant=53562678608209</URL>
           <PRICE_VAT>335.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -1, VI: S -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: S -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/MC-RockMortar_L_stavbox.webp?v=1776492154</IMGURL>
           <MANUFACTURER>MC-Bauchemie</MANUFACTURER>
           <DELIVERY>
@@ -53175,7 +53175,7 @@ Olejová lazura 3v1 pro dřevo v exteriéru. Impregnace, základ i lazura v jedn
   </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hk-lazura-3v1?variant=54064450175313</URL>
           <PRICE_VAT>1100.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: 794 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 794 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HK-lazura-3v1_dl_stavbox.jpg?v=1781440745</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -88193,7 +88193,10 @@ vhodná na všechny sádrové a cementové podklady ve vnitřním prostředí. S
         <SHOPITEM>
           <PRODUCTNAME>Schönox SU · rychletuhnoucí flexibilní spárovací hmota · šedá · 5kg</PRODUCTNAME>
           <DESCRIPTION>Rychletuhnoucí flexibilní univerzální spárovací hmota.
-pro spárování kamenných dlaždic, jemně slinutých dlaždic, pásků, klinkerů, dlažby z lomového kamene, ztenčených cihel a podobných materiálů s málo savým nebo nesavým střepem. Rovněž pro nestálobarevný přírodní kámen v trvale vlhkém prostředí a tam, kde je spárovací hmota vystavena velkému mechanickému a tepelnému namáhání. Pro vnitřní i vnější prostory.</DESCRIPTION>
+pro spárování kamenných dlaždic, jemně slinutých dlaždic, pásků, klinkerů, dlažby z lomového kamene, ztenčených cihel a podobných materiálů s málo savým nebo nesavým střepem. Rovněž pro nestálobarevný přírodní kámen v trvale vlhkém prostředí a tam, kde je spárovací hmota vystavena velkému mechanickému a tepelnému namáhání. Pro vnitřní i vnější prostory.
+
+  
+</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/schonox-su?variant=56139285561681</URL>
           <PRICE_VAT>470.0</PRICE_VAT>
           <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
@@ -88228,7 +88231,10 @@ pro spárování kamenných dlaždic, jemně slinutých dlaždic, pásků, klink
         <SHOPITEM>
           <PRODUCTNAME>Schönox SU · rychletuhnoucí flexibilní spárovací hmota · šedá · 15kg</PRODUCTNAME>
           <DESCRIPTION>Rychletuhnoucí flexibilní univerzální spárovací hmota.
-pro spárování kamenných dlaždic, jemně slinutých dlaždic, pásků, klinkerů, dlažby z lomového kamene, ztenčených cihel a podobných materiálů s málo savým nebo nesavým střepem. Rovněž pro nestálobarevný přírodní kámen v trvale vlhkém prostředí a tam, kde je spárovací hmota vystavena velkému mechanickému a tepelnému namáhání. Pro vnitřní i vnější prostory.</DESCRIPTION>
+pro spárování kamenných dlaždic, jemně slinutých dlaždic, pásků, klinkerů, dlažby z lomového kamene, ztenčených cihel a podobných materiálů s málo savým nebo nesavým střepem. Rovněž pro nestálobarevný přírodní kámen v trvale vlhkém prostředí a tam, kde je spárovací hmota vystavena velkému mechanickému a tepelnému namáhání. Pro vnitřní i vnější prostory.
+
+  
+</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/schonox-su?variant=56139304829265</URL>
           <PRICE_VAT>1195.0</PRICE_VAT>
           <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
@@ -88256,6 +88262,567 @@ pro spárování kamenných dlaždic, jemně slinutých dlaždic, pásků, klink
           <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
 
           <CUSTOM_LABEL_0>THACEA-ENEHCYL</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox TEX XTREME · disperzní lepidlo na textilní krytiny · 14kg</PRODUCTNAME>
+          <DESCRIPTION>Disperzní lepidlo na textilní krytiny s velmi nízkým obsahem emisí.
+Vhodné pro lepení všech druhů běžných textilních krytin, vč. vpichovaných, na savých podkladech. Rychlý nárůst přídržnosti díky bezpečné technologii. Stavební výrobek zkoušený na emise na základě principů DIBt. Vysoká přídržnost. Rychlý nástup lepicí síly.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-tex-xtreme</URL>
+          <PRICE_VAT>2430.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Tex-Xtreme_stavbox.webp?v=1796646722</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>577511</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895495880</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>ENYTCUO-KYOACUY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox TS · kročejová izolace z korku a PU granulátu · 20 m2 (1x20 m)</PRODUCTNAME>
+          <DESCRIPTION>Kročejová izolace ze směsi korku a PU granulátu.
+Vhodná ke zlepšení zvukově i tepelně izolačních vlastností bytového komfortu v novostavbách i při rekonstrukcích. Izolace hluku SCHÖNOX TS je vhodná na stěny a podlahy. Podložka utlumí hluk cca o 17 dB. a zároveň zvýší tepelný odpor podlahy o 0,04 m2 K/W. Podložka se fixuje disperzním lepidlem SCHÖNOX EMICLASSIC.
+Tloušťka materiálu: přibl. 3 mm</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-ts</URL>
+          <PRICE_VAT>6690.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_TS_stavbox.webp?v=1796647822</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>483535</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Tepelné izolace</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447021832</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>NEUTCA-TYYLCK</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox TSD · zvukově izolační a separační rohož 3 mm · 6,25 m2 (1,25x5 m)</PRODUCTNAME>
+          <DESCRIPTION>Zvukově izolační rohož.
+Je oddělovací, trhliny přemosťující a zvukově izolační rohož, skládající se z granulí z čisté gumy, která zajišťuje optimální adhezi s výrobky pro instalaci obkladů SCHÖNOX. Pro vnitřní použití. Ideální pro renovace a novostavby. Tloušťka pouze 3,0 mm.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-tsd</URL>
+          <PRICE_VAT>2540.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_TSD_stavbox.webp?v=1796655292</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>483537</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Tepelné izolace</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447019150</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EOONCOH-KLYOCAY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox TT FLEX DUR · flexibilní lepidlo na vysoce zatížené podlahy · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Flexibilní podlahové lepidlo pro vysoce zatížené plochy.
+Pro odolné lepení keramické dlažby a přírodního kamene ve vnějším vysoce namáhaném prostředí, jako jsou průmyslové podlahy. Založené na technologii SCHÖNOX CLIMATRIX®, která činí toto lepidlo neobyčejně odolným vůči tepelné zátěži a vlhkosti. Součást systému SCHÖNOX BALTERRA®. Pro podlahy ve vnitřním i vnějším prostředí.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-tt-flex-dur</URL>
+          <PRICE_VAT>1390.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_TT-Flex-Dur_stavbox.webp?v=1796657296</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>486869</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>4016447012359</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>YAECOH-EAONCAY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox UNIPLAN · cementová samonivelační stěrka do 10 mm · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Cementová samonivelační stěrka s velmi nízkým obsahem emisí pro tenké vrstvy do 10 mm.
+Používá se pro vyrovnávání ploch před pokládkou podlahových krytin a dlažeb. Doporučeno pod všechny povlakové krytiny ve vnitřním prostředí. Od 1 mm je možno použít pod kolečkové židle a pod parkety za použití pružných lepidel. Vyznačuje se jednoduchou aplikací a dobrým rozlivem. Klasifikace: CT-C25-F6.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-uniplan</URL>
+          <PRICE_VAT>895.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Uniplan_stavbox.webp?v=1796658035</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>539081</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Samonivelační stěrky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Cement</CATEGORYTEXT>
+            
+
+          <EAN>7612895389226</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OOECKO-EUOYCTO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>PCI Pericol® FlexPlus · flexibilní cementové lepidlo · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Flexibilní cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí.
+Flexibilní cementové lepidlo se sníženým skluzem a prodlouženou dobou zavadnutí. Omezený skluz pomáhá udržet lepené prvky na místě a delší doba usnadňuje práci.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/pci-pericol-flexplus</URL>
+          <PRICE_VAT>640.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/PCI_Pericol-FlexPlus_stavbox.webp?v=1796659571</IMGURL>
+          <MANUFACTURER>PCI</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>786256</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            
+
+          <EAN>8595078212315</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>HLKCEY-TOHCKH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox UNITECH · disperzní lepidlo na textil, linoleum, PVC a CV · 3kg</PRODUCTNAME>
+          <DESCRIPTION>Disperzní lepidlo bez obsahu rozpouštědel.
+vhodné pro lepení textilních krytin s rubem z PVC, syntetickým nebo netkaným rubem, vpichovaných krytin, krytin z přírodních vláken s kokosovým nebo sisalovým rubem, linolea v pásech a podlahových krytin z PVC a CV na vhodné savé podklady ve vnitřním prostředí. Vhodný pro kolečkové židle i na podlahové topení.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-unitech?variant=56154515210577</URL>
+          <PRICE_VAT>575.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Unitech_stavbox.webp?v=1796666461</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>555004</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895443843</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>HOECHO-ATNCYK</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox UNITECH · disperzní lepidlo na textil, linoleum, PVC a CV · 20kg</PRODUCTNAME>
+          <DESCRIPTION>Disperzní lepidlo bez obsahu rozpouštědel.
+vhodné pro lepení textilních krytin s rubem z PVC, syntetickým nebo netkaným rubem, vpichovaných krytin, krytin z přírodních vláken s kokosovým nebo sisalovým rubem, linolea v pásech a podlahových krytin z PVC a CV na vhodné savé podklady ve vnitřním prostředí. Vhodný pro kolečkové židle i na podlahové topení.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-unitech?variant=56154544013649</URL>
+          <PRICE_VAT>2570.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_Unitech_stavbox.webp?v=1796666461</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>484455</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Průmyslová lepidla</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447007607</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>EOTHCTN-HUKKCOY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox WD FLEX · vodoodpudivá spárovací hmota pro úzké spáry · antracit</PRODUCTNAME>
+          <DESCRIPTION>Snadno použitelná vodoodpudivá flexibilní spárovací hmota.
+Pro úzké spáry podle DIN 18 352. Pro spárování obkladů a dlaždic z kamene a kameniny ve vnitřním i vnějším prostředí na stěnách i na podlahách.
+Balení: 5 kg
+
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-wd-flex?variant=56154724729169</URL>
+          <PRICE_VAT>440.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_WD-Flex_stavbox.webp?v=1796667784</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>582561</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895507699</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KTUCL-OKUCH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox WD FLEX · vodoodpudivá spárovací hmota pro úzké spáry · bílá</PRODUCTNAME>
+          <DESCRIPTION>Snadno použitelná vodoodpudivá flexibilní spárovací hmota.
+Pro úzké spáry podle DIN 18 352. Pro spárování obkladů a dlaždic z kamene a kameniny ve vnitřním i vnějším prostředí na stěnách i na podlahách.
+Balení: 5 kg
+
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-wd-flex?variant=56154839777617</URL>
+          <PRICE_VAT>440.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_WD-Flex_stavbox.webp?v=1796667784</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>582582</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895507996</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KTUCL-OKUCH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox WD FLEX · vodoodpudivá spárovací hmota pro úzké spáry · jasmínová</PRODUCTNAME>
+          <DESCRIPTION>Snadno použitelná vodoodpudivá flexibilní spárovací hmota.
+Pro úzké spáry podle DIN 18 352. Pro spárování obkladů a dlaždic z kamene a kameniny ve vnitřním i vnějším prostředí na stěnách i na podlahách.
+Balení: 5 kg
+
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-wd-flex?variant=56154839810385</URL>
+          <PRICE_VAT>440.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_WD-Flex_stavbox.webp?v=1796667784</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>582576</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895507873</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KTUCL-OKUCH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox WD FLEX · vodoodpudivá spárovací hmota pro úzké spáry · manhattan</PRODUCTNAME>
+          <DESCRIPTION>Snadno použitelná vodoodpudivá flexibilní spárovací hmota.
+Pro úzké spáry podle DIN 18 352. Pro spárování obkladů a dlaždic z kamene a kameniny ve vnitřním i vnějším prostředí na stěnách i na podlahách.
+Balení: 5 kg
+
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-wd-flex?variant=56154839843153</URL>
+          <PRICE_VAT>440.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_WD-Flex_stavbox.webp?v=1796667784</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>582577</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895507897</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KTUCL-OKUCH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox WD FLEX · vodoodpudivá spárovací hmota pro úzké spáry · sťríbrně šedá</PRODUCTNAME>
+          <DESCRIPTION>Snadno použitelná vodoodpudivá flexibilní spárovací hmota.
+Pro úzké spáry podle DIN 18 352. Pro spárování obkladů a dlaždic z kamene a kameniny ve vnitřním i vnějším prostředí na stěnách i na podlahách.
+Balení: 5 kg
+
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-wd-flex?variant=56154839875921</URL>
+          <PRICE_VAT>440.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_WD-Flex_stavbox.webp?v=1796667784</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>582581</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895507972</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KTUCL-OKUCH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox WD FLEX · vodoodpudivá spárovací hmota pro úzké spáry · šedá</PRODUCTNAME>
+          <DESCRIPTION>Snadno použitelná vodoodpudivá flexibilní spárovací hmota.
+Pro úzké spáry podle DIN 18 352. Pro spárování obkladů a dlaždic z kamene a kameniny ve vnitřním i vnějším prostředí na stěnách i na podlahách.
+Balení: 5 kg
+
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-wd-flex?variant=56154839908689</URL>
+          <PRICE_VAT>440.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_WD-Flex_stavbox.webp?v=1796667784</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>582572</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895509112</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KTUCL-OKUCH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox WD FLEX · vodoodpudivá spárovací hmota pro úzké spáry · tmavě šedá</PRODUCTNAME>
+          <DESCRIPTION>Snadno použitelná vodoodpudivá flexibilní spárovací hmota.
+Pro úzké spáry podle DIN 18 352. Pro spárování obkladů a dlaždic z kamene a kameniny ve vnitřním i vnějším prostředí na stěnách i na podlahách.
+Balení: 5 kg
+
+ </DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-wd-flex?variant=56154839941457</URL>
+          <PRICE_VAT>440.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_WD-Flex_stavbox.webp?v=1796667784</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>582571</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895507828</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>KTUCL-OKUCH</CUSTOM_LABEL_0>
         </SHOPITEM>
       
     
