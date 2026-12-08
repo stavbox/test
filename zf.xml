@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2452 -->
-<!-- Total individual products: 743 -->
-<!-- Created: 2026-12-08 00:00:24 -->
-<!-- Trigger: mechanic/scheduler/daily -->
+<!-- Total products+variants: 2458 -->
+<!-- Total individual products: 749 -->
+<!-- Created: 2026-12-08 15:48:36 -->
+<!-- Trigger: shopify/inventory_levels/update -->
 
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   
@@ -487,7 +487,7 @@ Inhibitor solí pro sanaci zdiva. Neutralizuje sírany, zlepšuje přilnavost om
 Polymerem modifikovaná minerální stěrka, která slouží jako hydroizolace stavebních konstrukcí ve vnějším i vnitřním prostředí. Brzy po aplikaci je odolná proti dešti a po 24 hodinách vytvrzení může být vystavena tlakové vodě. Hydroizolace KÖSTER NB 4000 je elastická a přemosťuje trhliny a je vhodný pro těsnění v oblastech jako jsou sklepy, základové desky, zdivo a opravy vadných hydroizolačních vrstev.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-nb-4000-25kg</URL>
           <PRICE_VAT>4235.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 15, VI: 86 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 16, VI: 86 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-NB-4000-25kg-hydroizolacni-sterka.jpg?v=1756189360</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -525,7 +525,7 @@ KÖSTER NB 1 Grey je minerální hydroizolační nátěr, který obsahuje krysta
 KÖSTER NB 1 Grey se aplikuje jako uzavřená vrstva, která je absolutně vodotěsná tlakové vodě až do 13 barů. Obsahuje přísady, které aktivně pronikají do pórů a do kapilární struktury podkladu, kde reagují a utváří pevnou krystalickou vazbu. Kromě hydraulického vytvrzování těsnicí stěrky může být krystalizační proces reaktivován, což vede k samovolnému ucpávání případných následně vzniklých mikrotrhlin v podkladu. Hydroizolace s KÖSTER NB 1 Grey by měla být prováděna pouze na podklady bez pohyblivých trhlin. Pohyblivé trhliny, konstrukční spáry nebo dilatační spáry musí být ošetřeny jinými systémy, jako jsou např. KÖSTER Joint Tape, KÖSTER Injektážní pryskyřice nebo KÖSTER Joint Sealant FS. KÖSTER SB-Bonding Emulsion dodává materiálu flexibilitu.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-nb-1-grey-25kg</URL>
           <PRICE_VAT>1650.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 94 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 4, VI: 94 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-NB-1-Grey-25kg-hydroizolace-proti-tlakove-vode.jpg?v=1755852099</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -636,7 +636,7 @@ Vyroben v Německu 🇩🇪
 HORIZONT-IN Cream je injektážní krém bez obsahu rozpouštědel na silan-siloxanové bázi. Účinná silansiloxanová složka tvoří min. 80 % výrobku. Toto složení zaručuje rychlý prostup do kapilárních systémů typických pro běžné minerální stavební materiály a v nich utváří trvalou horizontální bariéru proti vzlínající vlhkosti. Vyznačuje se velmi snadným použitím, protože se vtlačuje přímo do vyvrtaných otvorů například za pomoci kvalitního tlakového zahradního postřikovače.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/bauprotect-horizont-in-cream-injektazni-krem?variant=52603952988497</URL>
           <PRICE_VAT>3935.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 2, VI: 30 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 6, VI: 30 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Bauprotect-Horizont-In-Cream-injektazni-kremt.jpg?v=1755783949</IMGURL>
           <MANUFACTURER>Bauprotect</MANUFACTURER>
           <DELIVERY>
@@ -671,7 +671,7 @@ Vyroben v Německu 🇩🇪
 HORIZONT-IN Cream je injektážní krém bez obsahu rozpouštědel na silan-siloxanové bázi. Účinná silansiloxanová složka tvoří min. 80 % výrobku. Toto složení zaručuje rychlý prostup do kapilárních systémů typických pro běžné minerální stavební materiály a v nich utváří trvalou horizontální bariéru proti vzlínající vlhkosti. Vyznačuje se velmi snadným použitím, protože se vtlačuje přímo do vyvrtaných otvorů například za pomoci kvalitního tlakového zahradního postřikovače.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/bauprotect-horizont-in-cream-injektazni-krem?variant=52603953021265</URL>
           <PRICE_VAT>14520.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -1, VI: 30 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 2, VI: 30 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Bauprotect-Horizont-In-Cream-injektazni-kremt.jpg?v=1755783949</IMGURL>
           <MANUFACTURER>Bauprotect</MANUFACTURER>
           <DELIVERY>
@@ -745,7 +745,7 @@ HADALAN® LF68 12P je jednosložkové polyuretanové pojivo, které má vysokou
 </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/hahne-hadalan-lf68-12p?variant=52564907229521</URL>
           <PRICE_VAT>7135.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 10 -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: 10 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Hahne-HADALAN-LF68-12P-polyuretanove-pojivo.jpg?v=1755784733</IMGURL>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <DELIVERY>
@@ -2213,7 +2213,7 @@ Trojvrstvý pás pro vnější izolaci. Vysoká odolnost, separace, ochrana prot
           <DESCRIPTION>Vytlačovací pistole na foliové sáčky (tzv. „salámy“) a kartuše, například pro Köster MS Joint Sealant.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-caulking-gun?variant=52596852818257</URL>
           <PRICE_VAT>700.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 0 -->
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: 0 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/J-989-caulking-gun_opt.jpg?v=1744053642</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -2246,7 +2246,7 @@ Trojvrstvý pás pro vnější izolaci. Vysoká odolnost, separace, ochrana prot
           <DESCRIPTION>Vytlačovací pistole na foliové sáčky (tzv. „salámy“) a kartuše, například pro Köster MS Joint Sealant.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-caulking-gun?variant=52596852851025</URL>
           <PRICE_VAT>1100.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 2, VI: 2 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 2 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/J-989-caulking-gun_opt.jpg?v=1744053642</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -2514,7 +2514,7 @@ HADALAN® Topcoat G 32P je jednosložková, UV záření odolná a vzdušnou vl
 </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/hahne-hadalan-topcoat-g-32p-2-5kg</URL>
           <PRICE_VAT>3750.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 2, VI: 10 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 10 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Hahne-HADALAN-Topcoat-G-32P-2-5kg-ochranny-lak.jpg?v=1755784625</IMGURL>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <DELIVERY>
@@ -2879,7 +2879,7 @@ Naředěný velmi tekutý produkt na bázi polymerů a silikátů. Jeho použit�
 KÖSTER Polysil TG 500 má také zpevňující a hydrofobizační funkci. Materiál je vhodný pro přípravu nasákavého podkladu pod těsnící malty, omítky a stěrkové hydroizolace.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-polysil-tg-500?variant=52622388068689</URL>
           <PRICE_VAT>380.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 16, VI: 15 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 17, VI: 15 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-Polysil-TG-500-penetrace.jpg?v=1755851589</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -2956,7 +2956,7 @@ KÖSTER KD 2 Blitzpowder (7,5kg)Vysoce reaktivní prášek s extrémně krátkou
 KÖSTER KD 3 tmel (3kg)Silicifikační kapalina s extrémně nízkou viskozitou. Aktivní složky pronikají hluboko do substrátu a reagují za vzniku nerozpustné sloučeniny. Póry jsou ucpány a trvale utěsněny procesem mineralizace</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-kd-system-18kg</URL>
           <PRICE_VAT>3665.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 3 -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: 3 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-KD-System-18kg-okamzita-trvala-ucpavka-tekouci-vody.jpg?v=1755851780</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -3029,7 +3029,7 @@ KÖSTER WP Mortar je rychle tuhnoucí těsnící malta pro reprofilaci povrchů.
           <DESCRIPTION>Zpomalující a ředící materiál pro sprejovou aplikaci NB 4000.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-nb-4000-spray-additive-250ml</URL>
           <PRICE_VAT>125.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 13, VI: 60 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 12, VI: 60 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-NB-4000-Spray-Additive-250ml-pridavek.jpg?v=1755852613</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -5935,7 +5935,7 @@ Opakovaně použitelný.</DESCRIPTION>
 Zpevňovač bez rozpouštědel na organokřemičité bázi (KSE), 30% gel, hluboká penetrace. Ideální pro porézní kámen nebo nesoudržné zdivo.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-kse-300?variant=52666201866577</URL>
           <PRICE_VAT>3590.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 13, VI: 24 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 12, VI: 24 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers-KSE-300-5l-zpevnovac-kamene-vysoka-koncentrace.jpg?v=1755862491</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -11483,7 +11483,7 @@ Přilne k mnoha povrchům, neobsahuje rozpouštědla, silikon, vodu, bitumen a i
 · jednosložkový (1K) materiál připravený k použití· bezešvý vrstva s jednoduchou aplikací· vysokoviskózní konzistence pro plochy se sklonem a vertikální plochy· přilnavost na různých podkladech· vynikající odolnost proti povětrnostním vlivům a ultrafialovému záření· ekologický produkt</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-ms-joint-sealant?variant=52617465495889</URL>
           <PRICE_VAT>295.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 10 -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: 10 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-MS-Joint-Sealant-jednoslozkovy-sparovaci-tmel-na-bazi-MS-polymeru.jpg?v=1755886982</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -11519,7 +11519,7 @@ Přilne k mnoha povrchům, neobsahuje rozpouštědla, silikon, vodu, bitumen a i
 · jednosložkový (1K) materiál připravený k použití· bezešvý vrstva s jednoduchou aplikací· vysokoviskózní konzistence pro plochy se sklonem a vertikální plochy· přilnavost na různých podkladech· vynikající odolnost proti povětrnostním vlivům a ultrafialovému záření· ekologický produkt</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-ms-joint-sealant?variant=52617465528657</URL>
           <PRICE_VAT>470.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 0 -->
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: 0 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-MS-Joint-Sealant-jednoslozkovy-sparovaci-tmel-na-bazi-MS-polymeru.jpg?v=1755886982</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -11555,7 +11555,7 @@ Přilne k mnoha povrchům, neobsahuje rozpouštědla, silikon, vodu, bitumen a i
 · jednosložkový (1K) materiál připravený k použití· bezešvý vrstva s jednoduchou aplikací· vysokoviskózní konzistence pro plochy se sklonem a vertikální plochy· přilnavost na různých podkladech· vynikající odolnost proti povětrnostním vlivům a ultrafialovému záření· ekologický produkt</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/koster-ms-joint-sealant?variant=52617465561425</URL>
           <PRICE_VAT>295.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 0 -->
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: 0 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Koster-MS-Joint-Sealant-jednoslozkovy-sparovaci-tmel-na-bazi-MS-polymeru.jpg?v=1755886982</IMGURL>
           <MANUFACTURER>Köster</MANUFACTURER>
           <DELIVERY>
@@ -18190,7 +18190,7 @@ Sika® Level-01 Primer je 1-komponentní, vodou ředitelná akrylátová disperz
 ✅ Proniká hluboko do struktury podkladu✅ Zabraňuje ztrátě vody do podkladu a tvorbě bublin v následné vrstvě✅ Zlepšuje soudržnost s podkladem a následnou vrstvou</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/sika-level-01-primer?variant=52645301059921</URL>
           <PRICE_VAT>310.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -1, VI: S -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Level-01-Primer_opt.jpg?v=1763713336</IMGURL>
           <MANUFACTURER>Sika</MANUFACTURER>
           <DELIVERY>
@@ -20629,7 +20629,7 @@ Sikafloor®-102 Level je cementový, polymery modifikovaný samonivelační a vy
 Barva: šedý prášek</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/sika-sikafloor-102-level-25kg</URL>
           <PRICE_VAT>515.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -1, VI: S -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/sikafloor-102-Level_opt.jpg?v=1767695879</IMGURL>
           <MANUFACTURER>Sika</MANUFACTURER>
           <DELIVERY>
@@ -33388,7 +33388,7 @@ Barva: šedá
      </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/botament-hero-greenhero</URL>
           <PRICE_VAT>820.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 11, VI: S -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 9, VI: S -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Botament_Hero_stavbox.webp?v=1790913881</IMGURL>
           <MANUFACTURER>Botament</MANUFACTURER>
           <DELIVERY>
@@ -44305,7 +44305,7 @@ KÖSTER Silicone Paint White je matná, vodou ředitelná, kapilárně hydrofob
 DAKORIT® Bituflex 20B je viskózní, snadno aplikovatelný, kaučukovým elastomerem obohacený bitumenový nátěr. Má velmi dobrou přilnavost ke všem běžným stavebním materiálům a je odolný proti odletujícím jiskrám a sálavému teplu. Není škodlivý podzemním vodám. DAKORIT® Bituflex 20B je vysoce odolný vůči UV záření, rozmrazovacím solím a agresivním látkám, které se obvykle nacházejí v půdě.</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/hahne-dakorit-bituflex-20b-23kg</URL>
           <PRICE_VAT>4620.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: 10 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 10 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/DAKORIT-Bituflex-20B_stavbox.webp?v=1776166038</IMGURL>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <DELIVERY>
@@ -52615,7 +52615,7 @@ Olejová lazura 3v1 pro dřevo v exteriéru. Impregnace, základ i lazura v jedn
   </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hk-lazura-3v1?variant=54064449552721</URL>
           <PRICE_VAT>405.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 2, VI: 0 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 0 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HK-lazura-3v1_dl_stavbox.jpg?v=1781440745</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -53210,7 +53210,7 @@ Olejová lazura 3v1 pro dřevo v exteriéru. Impregnace, základ i lazura v jedn
   </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hk-lazura-3v1?variant=54064450208081</URL>
           <PRICE_VAT>2165.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 551 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 2, VI: 551 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HK-lazura-3v1_dl_stavbox.jpg?v=1781440745</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -53735,7 +53735,7 @@ Olejová lazura 3v1 pro dřevo v exteriéru. Impregnace, základ i lazura v jedn
   </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hk-lazura-3v1?variant=54064450765137</URL>
           <PRICE_VAT>1990.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 4, VI: 550 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 550 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HK-lazura-3v1_dl_stavbox.jpg?v=1781440745</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -63482,7 +63482,7 @@ Nástupce HK lazury 3v1 s hybridním pojivem – lepší odolnost vůči vlhkost
     </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hk-lazura-3v1-plus?variant=54704646357329</URL>
           <PRICE_VAT>95.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: 91 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 91 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HK-lazura-3v1-_plus__dl_stavbox.jpg?v=1781550573</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -63517,7 +63517,7 @@ Nástupce HK lazury 3v1 s hybridním pojivem – lepší odolnost vůči vlhkost
     </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hk-lazura-3v1-plus?variant=54073922027857</URL>
           <PRICE_VAT>405.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 274 -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: 274 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HK-lazura-3v1-_plus__dl_stavbox.jpg?v=1781550573</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -64217,7 +64217,7 @@ Nástupce HK lazury 3v1 s hybridním pojivem – lepší odolnost vůči vlhkost
     </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hk-lazura-3v1-plus?variant=54073922584913</URL>
           <PRICE_VAT>1990.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 325 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 2, VI: 325 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HK-lazura-3v1-_plus__dl_stavbox.jpg?v=1781550573</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -67920,7 +67920,7 @@ Impregnační základ na dřevo v exteriéru. Chrání před zamodráním, hnilo
       </DESCRIPTION>
           <URL>https://www.stavbox.cz/products/remmers-hws-112-hartwachs-siegel?variant=54080751763793</URL>
           <PRICE_VAT>860.0</PRICE_VAT>
-          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 3, VI: 459 -->
+          <DELIVERY_DATE>0</DELIVERY_DATE><!-- LI: 1, VI: 459 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_HWS-112-Hartwachs-Siegel_dl_stavbox.jpg?v=1781617941</IMGURL>
           <MANUFACTURER>Remmers</MANUFACTURER>
           <DELIVERY>
@@ -88823,6 +88823,242 @@ Balení: 5 kg
           <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
 
           <CUSTOM_LABEL_0>KTUCL-OKUCH</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox XA · sádrová vyhlazovací a vyrovnávací stěrka · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Sádrová vyhlazovací a vyrovnávací stěrka s velmi nízkým obsahem emisí.
+zejména vhodné pro všechny podklady pod podlahy na bázi síranu vápenatého a také pro lité asfaltové potěry podle EN 13 813. Rovněž pro vnitřní použití na cementové podklady pod podlahy. Po přidání 6,0 l vody na 25,0 kg prášku je SCHÖNOX XA připraven k použití. Klasifikace: CA-C25–F6.
+
+  
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-xa</URL>
+          <PRICE_VAT>960.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_XA_stavbox.webp?v=1796722094</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>483097</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Samonivelační stěrky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>4016447022594</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>OYLCUO-EEHECHO</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox XC · cementová samonivelační stěrka do 10 mm · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Cementová samonivelační stěrka s velmi nízkým obsahem emisí pro tenké vrstvy do 10 mm.
+Patří k nové generaci cenově dostupných stěrek s dlouhou dobou napojování a skvělým rozlivem. Používá se pod všechny povlakové krytiny a keramické dlažby, vyjma celoplošně lepených parket. Vyniká jednoduchou aplikací a dlouhou otevřenou dobou. Klasifikace: CT-C20-F5.
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-xc</URL>
+          <PRICE_VAT>770.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_XC_stavbox.webp?v=1796723441</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>469887</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Samonivelační stěrky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Cement</CATEGORYTEXT>
+            
+
+          <EAN>7612895111483</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>NTUCLH-LUNCNY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox XP 15 · cementová samonivelační stěrka pro vrstvy 1–25 mm · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Cementová samonivelační stěrka pro vrstvy od 1 do 25 mm.
+Vhodné na všechny sádrové a cementové podklady ve vnitřním prostředí. SCHONOX XP se vyznačuje velmi malým smrštěním. Po přidání 5,5 l vody na 25,0 kg prášku je SCHÖNOX XP připraven k použití. Klasifikace: CT-C30-F7.
+
+  
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-xp-15</URL>
+          <PRICE_VAT>995.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_XP-15_stavbox.webp?v=1796724344</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>487562</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Samonivelační stěrky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Cement</CATEGORYTEXT>
+            
+
+          <EAN>4016447020477</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>AETCN-EEYOCY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox XR 40 · spárovací hmota pro vysokou zátěž a spáry 2–40 mm · 15kg</PRODUCTNAME>
+          <DESCRIPTION>Cementová spárovací hmota pro vysoká zatížení, pro spáry 2-40 mm.
+Pro spárování keramických obkladů a dlažeb v provozech, které jsou vystaveny vysokému mechanickému zatížení, posypovým solím, minerálním olejům a dočasnému chemickému zatížení. Vhodná pro dílny, průmyslové provozy, bazény nebo automyčky. SCHÖNOX XR 40 je vyrobena technologií CLIMATRIX a je tedy jednou ze složek systému SCHÖNOX BALTERRA. 
+
+  
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-xr-40</URL>
+          <PRICE_VAT>2420.0</PRICE_VAT>
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_XR-40_stavbox.webp?v=1796725098</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>579369</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895497914</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>ENYECTA-KYNOCLK</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ZM RAPID · rychlá cementová samonivelační stěrka · 25kg</PRODUCTNAME>
+          <DESCRIPTION>Rychle tvrdnoucí cementová samonivelační stěrka s velmi nízkými emisemi.
+Jedná se o velmi tvrdou a velmi rychlou stěrkovou hmotu s minimálním smrštěním a s krystalickou vazbou vody. Je použitelná téměř na všechny podklady, pro rychlé rekonstrukce. Používá se bez penetrace. Řadu typů krytin lze pokládat již po 90 minutách. Vhodná pro zátěž kolečkovými židlemi (od 1 mm) a zátěž pojezdem vysokozdvižných vozíků (od 3 mm). Možné nastavení pískem. Klasifikace: CT-C50–F10. Výrobek s certifikací EC1 PLUS pro velmi nízké emise.
+
+  
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-zm-rapid</URL>
+          <PRICE_VAT>1160.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: O -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ZM-Rapid_stavbox.webp?v=1796725913</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>483292</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Samonivelační stěrky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Cement</CATEGORYTEXT>
+            
+
+          <EAN>4016447022914</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>TEUCHH-EHANCKY</CUSTOM_LABEL_0>
+        </SHOPITEM>
+      
+    
+  
+          
+
+        <SHOPITEM>
+          <PRODUCTNAME>Schönox ZZ · jemná vyhlazovací stěrka na různé podklady i kov · 4,5kg</PRODUCTNAME>
+          <DESCRIPTION>Velmi jemná vyhlazovací stěrka, vysoce obohacená umělými pryskyřicemi, stálá.
+S vysokou pevností. Pro vyhlazování poškození v podkladu, pro vlepování armovacího pletiva SCHÖNOX RENOTEX. Možné stáhnout stěrku až do 0 mm. Vhodná prakticky na jakýkoliv podklad včetně kovu. Bez nutnosti předchozí penetrace.
+</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/schonox-zz</URL>
+          <PRICE_VAT>645.0</PRICE_VAT>
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Schonox_ZZ_stavbox.webp?v=1796727113</IMGURL>
+          <MANUFACTURER>Schönox</MANUFACTURER>
+          <DELIVERY>
+            <DELIVERY_ID>TOPTRANS</DELIVERY_ID>
+            <DELIVERY_PRICE>250</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>299</DELIVERY_PRICE_COD>
+            
+          </DELIVERY>
+          <DELIVERY>
+            <DELIVERY_ID>VLASTNI_VYDEJNI_MISTA</DELIVERY_ID>
+            <DELIVERY_PRICE>0</DELIVERY_PRICE>
+            <DELIVERY_PRICE_COD>0</DELIVERY_PRICE_COD>
+          </DELIVERY>
+          <ITEM_ID>582375</ITEM_ID>
+
+          <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Stavební materiál | Stavební pojiva | Samonivelační stěrky</CATEGORYTEXT>
+            <CATEGORYTEXT>Dům, byt a zahrada | Stavebniny | Zateplení a izolace | Stavební fólie</CATEGORYTEXT>
+            
+
+          <EAN>7612895505190</EAN>
+          <CONDITION>new</CONDITION>
+          <SHOP_DEPOTS>13867598</SHOP_DEPOTS>
+
+          <CUSTOM_LABEL_0>HLACUO-TAUCAT</CUSTOM_LABEL_0>
         </SHOPITEM>
       
     
