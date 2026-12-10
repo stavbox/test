@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Total products+variants: 2456 -->
+<!-- Total products+variants: 2457 -->
 <!-- Total individual products: 752 -->
-<!-- Created: 2026-12-09 14:38:38 -->
-<!-- Trigger: shopify/inventory_levels/update -->
+<!-- Created: 2026-12-10 00:00:25 -->
+<!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP>
   
@@ -21080,7 +21080,7 @@ Balení: 25kg</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/mc-bauchemie-mc-rockmortar-l?variant=53562678411601</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/MC-RockMortar_L_stavbox.webp?v=1776492154</IMGURL>
           <PRICE_VAT>485.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -1, VI: S -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie</CATEGORYTEXT>
           <MANUFACTURER>MC-Bauchemie</MANUFACTURER>
           
@@ -38298,15 +38298,30 @@ Vysoce vodoodpudivý krém pro fasády – na silanové bázi, ochrana proti de�
     
   
           <SHOPITEM>
+          <ITEM_ID>547305</ITEM_ID>
+          <PRODUCTNAME>Remmers Funcosil SL Alc · hydrofobní impregnace vápence a fasád · 5l</PRODUCTNAME>
+          <PRODUCT>Remmers Funcosil SL Alc · 5l - Hydrofobní impregnace pro vápenec</PRODUCT>
+          <DESCRIPTION>Bezbarvá hydrofobní impregnace na bázi silanu/siloxanu, určená zejména pro stavební materiály citlivé na rozpouštědla, oblasti napojení a vápencové povrchy.
+Bezbarvá hydrofobní impregnace na bázi silanu a siloxanu pro vápenec, památkové fasády a materiály citlivé na rozpouštědla. Odpuzuje vodu a je paropropustná.</DESCRIPTION>
+          <URL>https://www.stavbox.cz/products/remmers-funcosil-sl-alc?variant=56192220397905</URL>
+          <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_Funcosil-SL-Alc_stavbox.webp?v=1792076730</IMGURL>
+          <PRICE_VAT>2230.0</PRICE_VAT>
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: 0 -->
+          <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Hydroizolace</CATEGORYTEXT>
+          <MANUFACTURER>Remmers</MANUFACTURER>
+          
+        </SHOPITEM>
+      
+          <SHOPITEM>
           <ITEM_ID>547330</ITEM_ID>
           <PRODUCTNAME>Remmers Funcosil SL Alc · hydrofobní impregnace vápence a fasád · 30l</PRODUCTNAME>
           <PRODUCT>Remmers Funcosil SL Alc · 30l - Hydrofobní impregnace pro vápenec</PRODUCT>
           <DESCRIPTION>Bezbarvá hydrofobní impregnace na bázi silanu/siloxanu, určená zejména pro stavební materiály citlivé na rozpouštědla, oblasti napojení a vápencové povrchy.
 Bezbarvá hydrofobní impregnace na bázi silanu a siloxanu pro vápenec, památkové fasády a materiály citlivé na rozpouštědla. Odpuzuje vodu a je paropropustná.</DESCRIPTION>
-          <URL>https://www.stavbox.cz/products/remmers-funcosil-sl-alc</URL>
+          <URL>https://www.stavbox.cz/products/remmers-funcosil-sl-alc?variant=55326475747665</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Remmers_Funcosil-SL-Alc_stavbox.webp?v=1792076730</IMGURL>
           <PRICE_VAT>10650.0</PRICE_VAT>
-          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: -1, VI: 0 -->
+          <DELIVERY_DATE>14</DELIVERY_DATE><!-- LI: 0, VI: 0 -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Hydroizolace</CATEGORYTEXT>
           <MANUFACTURER>Remmers</MANUFACTURER>
           
