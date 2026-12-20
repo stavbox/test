@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Total products+variants: 2461 -->
 <!-- Total individual products: 755 -->
-<!-- Created: 2026-12-19 19:13:27 -->
-<!-- Trigger: shopify/inventory_levels/update -->
+<!-- Created: 2026-12-20 00:00:23 -->
+<!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP>
   
@@ -1073,7 +1073,7 @@ HADALAN® EBG 13E je dvousložková vysoce reaktivní disperze epoxidové prysk
           <URL>https://www.stavbox.cz/products/hahne-hadalan-ebg-13e-8-5kg</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Hahne-HADALAN-EBG-13E-8-5kg-penetrace-a-pojivo.jpg?v=1755784377</IMGURL>
           <PRICE_VAT>5295.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -1, VI: 10 -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: 10 -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Penetrace</CATEGORYTEXT>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <EAN>4004637403445</EAN>

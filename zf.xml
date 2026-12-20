@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Total products+variants: 2461 -->
 <!-- Total individual products: 755 -->
-<!-- Created: 2026-12-19 19:13:29 -->
-<!-- Trigger: shopify/inventory_levels/update -->
+<!-- Created: 2026-12-20 00:00:24 -->
+<!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   
@@ -2282,7 +2282,7 @@ Trojvrstvý pás pro vnější izolaci. Vysoká odolnost, separace, ochrana prot
 HADALAN® EBG 13E je dvousložková vysoce reaktivní disperze epoxidové pryskyřice, která může být použita jako základní penetrační nátěr, nebo v kombinaci se speciálním lehčeným plnivem HADALAN® FGM003 57M jako stěrková samonivelační hmota. V této podobě se nanáší v široké škále vrstev a na téměř všechny běžně používané podklady. Materiál HADALAN® EBG 13E je paropropustný, a proto může být použit na podkladech, které jsou vlhké a neodizolované. Díky těmto vlastnostem jsou plně eliminována rizika poruch povrchových vrstev, které vznikají tlakem vodních par (tvorba prasklin, osmotických bublin a odlupování).</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/hahne-hadalan-ebg-13e-8-5kg</URL>
           <PRICE_VAT>5295.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -1, VI: 10 -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: 0, VI: 10 -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Hahne-HADALAN-EBG-13E-8-5kg-penetrace-a-pojivo.jpg?v=1755784377</IMGURL>
           <MANUFACTURER>Hahne</MANUFACTURER>
           <DELIVERY>
