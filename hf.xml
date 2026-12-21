@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Total products+variants: 2461 -->
 <!-- Total individual products: 755 -->
-<!-- Created: 2026-12-21 00:00:23 -->
-<!-- Trigger: mechanic/scheduler/daily -->
+<!-- Created: 2026-12-21 16:16:10 -->
+<!-- Trigger: shopify/inventory_levels/update -->
 
 <SHOP>
   
@@ -16008,7 +16008,7 @@ M44 Crystal je všestranně použitelná spárovací hmota s hydrofobním efekte
           <URL>https://www.stavbox.cz/products/botament-m44-crystal?variant=53406914675025</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Botament_M44-Crystal_stavbox.webp?v=1774779921</IMGURL>
           <PRICE_VAT>210.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -2, VI: S -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -4, VI: S -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Spárovací hmoty</CATEGORYTEXT>
           <MANUFACTURER>Botament</MANUFACTURER>
           <EAN>5997953703254</EAN>
@@ -19418,7 +19418,7 @@ Balení: 310 ml kartuše
           <URL>https://www.stavbox.cz/products/botament-s5-supax?variant=53478680559953</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Botament_S5-Supax_stavbox.webp?v=1775736820</IMGURL>
           <PRICE_VAT>225.0</PRICE_VAT>
-          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -12, VI: S -->
+          <DELIVERY_DATE>2</DELIVERY_DATE><!-- LI: -13, VI: S -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Tmely, silikony a lepidla</CATEGORYTEXT>
           <MANUFACTURER>Botament</MANUFACTURER>
           <EAN>4030905134681</EAN>
