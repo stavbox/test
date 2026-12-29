@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Total products+variants: 2461 -->
 <!-- Total individual products: 755 -->
-<!-- Created: 2026-12-28 16:47:22 -->
-<!-- Trigger: shopify/inventory_levels/update -->
+<!-- Created: 2026-12-29 00:00:24 -->
+<!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP>
   
@@ -5803,7 +5803,7 @@ Sikafloor®-151 je 2-komponentní víceúčelová epoxidová pryskyřice s plniv
           <URL>https://www.stavbox.cz/products/sika-sikafloor-151?variant=52717209026897</URL>
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/Sikafloor-151_opt.jpg?v=1759489968</IMGURL>
           <PRICE_VAT>4450.0</PRICE_VAT>
-          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: 0, VI: S -->
+          <DELIVERY_DATE>1</DELIVERY_DATE><!-- LI: -1, VI: S -->
           <CATEGORYTEXT>Heureka.cz | Dílna, stavba, zahrada | Stavba | Stavební materiál | Stavební chemie | Penetrace</CATEGORYTEXT>
           <MANUFACTURER>Sika</MANUFACTURER>
           <EAN>7612895649948</EAN>
