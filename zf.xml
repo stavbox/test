@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Total products+variants: 2461 -->
 <!-- Total individual products: 755 -->
-<!-- Created: 2026-12-31 14:42:48 -->
-<!-- Trigger: shopify/inventory_levels/update -->
+<!-- Created: 2027-01-01 00:00:27 -->
+<!-- Trigger: mechanic/scheduler/daily -->
 
 <SHOP xmlns="http://www.zbozi.cz/ns/offer/1.0">
   
@@ -25772,7 +25772,7 @@ Sikafloor® CureHard GL je vodou ředitelný prostředek na bázi křemičitanů
 Barva: mléčně bílá kapalina</DESCRIPTION>
           <URL>https://www.stavbox.cz/products/sika-sikafloor-curehard-gl?variant=52854515073361</URL>
           <PRICE_VAT>75055.0</PRICE_VAT>
-          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: -1, VI: T -->
+          <DELIVERY_DATE>5</DELIVERY_DATE><!-- LI: 0, VI: T -->
           <IMGURL>https://cdn.shopify.com/s/files/1/0896/2146/3377/files/sika-generic-02_opt.jpg?v=1767793518</IMGURL>
           <MANUFACTURER>Sika</MANUFACTURER>
           <DELIVERY>
